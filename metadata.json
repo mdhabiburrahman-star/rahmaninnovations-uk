@@ -1,0 +1,6 @@
+{
+  "name": "Rahman Innovations Ltd",
+  "description": "Official corporate portal for Rahman Innovations Ltd, a UK technology, AI, automation, and digital commerce enterprise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
